@@ -1,0 +1,16 @@
+# Environments & Local Secrets
+.env
+.env.*
+*.env
+
+# Operating System & IDE Artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs & Temporary Test Files
+*.log
+tests/*.tmp
+tests/output/
+node_modules/
